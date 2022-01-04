@@ -24,3 +24,14 @@
 &nbsp;&nbsp;&nbsp;&nbsp;8.Greedy<br>
 &nbsp;&nbsp;&nbsp;&nbsp;9.Trie<br>
 &nbsp;&nbsp;&nbsp;&nbsp;10.<br>
+
+
+<B>Combinations:</B>
+
+<B>String:</B><br>
+	&nbsp;&nbsp;&nbsp;&nbsp;a)With all the DataStructures<br>
+	&nbsp;&nbsp;&nbsp;&nbsp;b)With Bit<br>
+	&nbsp;&nbsp;&nbsp;&nbsp;c)Sorting,Searching,Hashing<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;d)To apply Recursion,BackTracking<br>
+
+
