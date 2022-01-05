@@ -27,16 +27,16 @@
 
 <B>Combinations:</B>
 
-|Topics|Insertion|Deletion|Merge|Sorting|Searching|Hashing|Stack|Queue|Recursion|BackTracking|Greedy|
-|------|---------|--------|------|-------|---------|-------|-----|-----|---------|------------|-------|
-|<B>String<B>|N|N|Y|Y|Y|Y|Y|Y|Y|Y|Y|
-|<B>Bit<B>|N|N|N|Y|Y|Y|Y|Y|Y|Y|Y|
-|<B>Linked List<B>|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|
-|<B>Double Linked List<B>|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|
-|<B>Binary Tree<B>|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|
-|<B>Binary Search Tree<B>|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|
-|<B>Min Heap<B>|Y|Y|N|Y|Y|Y|Y|Y|Y|Y|Y|
-|<B>Max Heap<B>|Y|Y|N|Y|Y|Y|Y|Y|Y|Y|Y|
+|Topics|Insertion|Deletion|Merge|Sorting|Searching|Hashing|Stack|Queue|Recursion|BackTracking|Greedy|Dynamic Programming|
+|------|---------|--------|------|-------|---------|-------|-----|-----|---------|------------|-------|-----------------|
+|<B>String<B>|N|N|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|
+|<B>Bit<B>|N|N|N|Y|Y|Y|Y|Y|Y|Y|Y|Y|
+|<B>Linked List<B>|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|
+|<B>Double Linked List<B>|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|
+|<B>Binary Tree<B>|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|
+|<B>Binary Search Tree<B>|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|
+|<B>Min Heap<B>|Y|Y|N|Y|Y|Y|Y|Y|Y|Y|Y|Y|
+|<B>Max Heap<B>|Y|Y|N|Y|Y|Y|Y|Y|Y|Y|Y|Y|
 
 
 <B>Specific Algorithms for Each DataStructure :</B>
