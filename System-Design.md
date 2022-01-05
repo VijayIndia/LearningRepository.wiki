@@ -1,16 +1,18 @@
-System Design:
-	a)High Level Technical Design
-	b)Low Level Technical Design
-	c)Database Schema
-	d)DataSize Estimation
-	e)Component Design
-	f)
-
+**System Design:**<br>
+	&nbsp;&nbsp;&nbsp;&nbsp;a)High Level Technical Design<br>
+	&nbsp;&nbsp;&nbsp;&nbsp;b)Low Level Technical Design<br>
+	&nbsp;&nbsp;&nbsp;&nbsp;c)Database Schema<br>
+	&nbsp;&nbsp;&nbsp;&nbsp;d)DataSize Estimation<br>
+	&nbsp;&nbsp;&nbsp;&nbsp;e)Component Design<br>
+	
+|Tasks|Data Partitioning - LCAP Theorem|
+|-----|-----------|
+|Caching||
+|Indexing|
+|Proxies|
 Things to know in System Design:
 		a)Caching
-		b)Indexing
-c)Proxies
-d)
+
 
 		c)Data Partitioning
 		d)CAP Theorem
