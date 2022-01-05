@@ -23,24 +23,31 @@
 &nbsp;&nbsp;&nbsp;&nbsp;8.String<br>
 &nbsp;&nbsp;&nbsp;&nbsp;8.Greedy<br>
 &nbsp;&nbsp;&nbsp;&nbsp;9.Trie<br>
-&nbsp;&nbsp;&nbsp;&nbsp;10.<br>
 
 
 <B>Combinations:</B>
 
-<B>String:</B><br>
-	&nbsp;&nbsp;&nbsp;&nbsp;a)With all the DataStructures<br>
-	&nbsp;&nbsp;&nbsp;&nbsp;b)With Bit<br>
-	&nbsp;&nbsp;&nbsp;&nbsp;c)Sorting,Searching,Hashing<br>
-        &nbsp;&nbsp;&nbsp;&nbsp;d)To apply Recursion,BackTracking<br>
+|Topics|Insertion|Deletion|Merge|Sorting|Searching|Hashing|Stack|Queue|Recursion|BackTracking|Greedy|
+|------|---------|--------|------|-------|---------|-------|-----|-----|---------|------------|-------|
+|<B>String<B>|N|N|Y|Y|Y|Y|Y|Y|Y|Y|Y|
+|<B>Bit<B>|N|N|N|Y|Y|Y|Y|Y|Y|Y|Y|
+|<B>Linked List<B>|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|
+|<B>Double Linked List<B>|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|
+|<B>Binary Tree<B>|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|
+|<B>Binary Search Tree<B>|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|
+|<B>Min Heap<B>|Y|Y|N|Y|Y|Y|Y|Y|Y|Y|Y|
+|<B>Max Heap<B>|Y|Y|N|Y|Y|Y|Y|Y|Y|Y|Y|
 
-|Topics|Sorting|Searching|Hashing|Stack|Queue|Recursion|BackTracking|Greedy|
-|------|-------|---------|-------|-----|-----|---------|------------|-------|
-|<B>String<B>|Y|Y|Y|Y|Y|Y|Y|Y|
-|<B>Bit<B>|Y|Y|Y|Y|Y|Y|Y|Y|
-|<B>Linked List<B>|Y|Y|Y|Y|Y|Y|Y|Y|
-|<B>Double Linked List<B>|Y|Y|Y|Y|Y|Y|Y|Y|
-|<B>Tree<B>|Y|Y|Y|Y|Y|Y|Y|Y|
+
+<B>Specific Algorithms for Each DataStructure :</B>
+
+String:
+
+<B>Advanced Trees:<B>
+
+&nbsp;&nbsp;&nbsp;&nbsp;1)AVL Tree<br>
+&nbsp;&nbsp;&nbsp;&nbsp;2)B-Tree<br>
+&nbsp;&nbsp;&nbsp;&nbsp;3)Red-Black Tree<br>
 
 
 
