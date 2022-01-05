@@ -34,4 +34,14 @@
 	&nbsp;&nbsp;&nbsp;&nbsp;c)Sorting,Searching,Hashing<br>
         &nbsp;&nbsp;&nbsp;&nbsp;d)To apply Recursion,BackTracking<br>
 
+|Topics|Sorting|Searching|Hashing|Stack|Queue|Recursion|BackTracking|Greedy|
+|------|-------|---------|-------|-----|-----|---------|------------|-------|
+|<B>String<B>|Y|Y|Y|Y|Y|Y|Y|Y|
+|<B>Bit<B>|Y|Y|Y|Y|Y|Y|Y|Y|
+|<B>Linked List<B>|Y|Y|Y|Y|Y|Y|Y|Y|
+|<B>Double Linked List<B>|Y|Y|Y|Y|Y|Y|Y|Y|
+|<B>Tree<B>|Y|Y|Y|Y|Y|Y|Y|Y|
+
+
+
 
