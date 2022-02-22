@@ -18,10 +18,10 @@
 
 **Object Oriented Design books:**<br>
 
-&nbsp;&nbsp;&nbsp;1)The Object  oriented thought process<br>
-&nbsp;&nbsp;&nbsp;2)Design patterns by four<br>
-&nbsp;&nbsp;&nbsp;3)Head first design patterns<br>
-&nbsp;&nbsp;&nbsp;4)Clean code<br>
+&nbsp;&nbsp;&nbsp;1)The Object oriented thought process<br>
+&nbsp;&nbsp;&nbsp;2)Design Patterns: Elements of Reusable Object-Oriented Software<br>
+&nbsp;&nbsp;&nbsp;3)Head First Design Patterns: Building Extensible and Maintainable Object-Oriented Software<br>
+&nbsp;&nbsp;&nbsp;4)Clean Code: A Handbook of Agile Software Craftsmanship<br>
 &nbsp;&nbsp;&nbsp;5)Head first Object oriented analysis and design<br>
 	
 
