@@ -4,7 +4,27 @@
 	&nbsp;&nbsp;&nbsp;&nbsp;c)Database Schema<br>
 	&nbsp;&nbsp;&nbsp;&nbsp;d)DataSize Estimation<br>
 	&nbsp;&nbsp;&nbsp;&nbsp;e)Component Design<br>
+
+**System Design books :**<br>
+&nbsp;&nbsp;&nbsp;1)Designing data-intensive applications<br>
+&nbsp;&nbsp;&nbsp;2)System Design Interview - Alex Xu<br>
+&nbsp;&nbsp;&nbsp;3)Solution's Architect's Handbook<br>
+&nbsp;&nbsp;&nbsp;4)Fundamentals to Software Architecture<br>
+&nbsp;&nbsp;&nbsp;5)Three Easy Pieces<br>
+&nbsp;&nbsp;&nbsp;6)Software architecture in Practice by Bass, Clements, and Kazaman<br>
+&nbsp;&nbsp;&nbsp;7)Patterns of Enterprise Application Architecture by Martin Fowler<br>
+&nbsp;&nbsp;&nbsp;8)Web scalability for start up engineers<br>
+&nbsp;&nbsp;&nbsp;9)Database Internals<br>
+
+**Object Oriented Design books:**<br>
+
+&nbsp;&nbsp;&nbsp;1)The Object  oriented thought process<br>
+&nbsp;&nbsp;&nbsp;2)Design patterns by four<br>
+&nbsp;&nbsp;&nbsp;3)Head first design patterns<br>
+&nbsp;&nbsp;&nbsp;4)Clean code<br>
+&nbsp;&nbsp;&nbsp;5)Head first Object oriented analysis and design<br>
 	
+
 |Tasks|Data Partitioning - LCAP Theorem|
 |-----|-----------|
 |Caching||
