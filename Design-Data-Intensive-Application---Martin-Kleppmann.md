@@ -1,4 +1,4 @@
-Index:<br>
+**Index:**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1)Fundamental design of Data intensive Applications<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2)Migrating data from Single machine to Distributed System<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3)Deriving DataSet from other dataset and streaming<br>
@@ -27,3 +27,6 @@ Applications faces Data intensive application challenges and not Compute intensi
 |Database|Cache|Index|Stream Processing|Batch Processing|
 |--------|-----|-----|-----------------|----------------|
 |Permanently Storing data|Speed up Read|Searching or Filtering by Keys|Handle Data Asynchronously|Splitting the large-sized accumulated data|
+
+Redis is both MQ and DataStorage.<br>
+Apache Kafka is both MQ and Database<br>
