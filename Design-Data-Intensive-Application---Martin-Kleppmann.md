@@ -28,5 +28,9 @@ Applications faces Data intensive application challenges and not Compute intensi
 |--------|-----|-----|-----------------|----------------|
 |Permanently Storing data|Speed up Read|Searching or Filtering by Keys|Handle Data Asynchronously|Splitting the large-sized accumulated data|
 
-Redis is both MQ and DataStorage.<br>
-Apache Kafka is both MQ and Database<br>
+Redis is a DataStore but can also be a MQ.<br>
+Apache Kafka is a MQ but can also be an Database<br>
+Memcache - Application managed Caching layer.<br>
+ElasticSearch - Full-text search
+
+![](https://user-images.githubusercontent.com/15185122/155851714-2a70951f-bf0d-4781-b795-406bea2e9197.png)
