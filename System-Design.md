@@ -23,7 +23,13 @@
 &nbsp;&nbsp;&nbsp;3)Head First Design Patterns: Building Extensible and Maintainable Object-Oriented Software<br>
 &nbsp;&nbsp;&nbsp;4)Clean Code: A Handbook of Agile Software Craftsmanship<br>
 &nbsp;&nbsp;&nbsp;5)Head first Object oriented analysis and design<br>
-	
+
+
+**API Design books:**<br>
+
+&nbsp;&nbsp;&nbsp;1)Irresistible APIs<br> 
+&nbsp;&nbsp;&nbsp;2)API Design Patterns<br>
+&nbsp;&nbsp;&nbsp;3)The Design of Web APIs<br>	
 
 |Tasks|Data Partitioning - LCAP Theorem|
 |-----|-----------|
