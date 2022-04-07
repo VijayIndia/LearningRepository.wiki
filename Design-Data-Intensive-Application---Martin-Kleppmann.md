@@ -66,3 +66,20 @@ Ex:<br>
 |3)i)Inorder to increase reliability , we need to be handling Fault by building a fault-tolerant system.<br>ii)For that we need to trigger the faults deliberately at server level and application level.<br> **Ex:The Netflix Chaos Monkey** is used to fail the server|||
 |Hardware faults are pretty common that with a strong cluster of 10,000 disks, we should be expecting an average of one disk to die per day.|||
 
+**Twitter Case Study:**<br>
+Components : Users - Followers and Followee, Tweets.<br>
+General workflow:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;i)Followee Posts tweets<br>&nbsp;&nbsp;&nbsp;&nbsp;ii)Write operation of Followes tweet is stored<br>&nbsp;&nbsp;&nbsp;&nbsp;ii)Followers HomeScreen loads(Requests new tweets data)<br>
+Requirement:<br> 
+&nbsp;&nbsp;&nbsp;&nbsp;Tweets needs to be delivered in less than 5 seconds for a max of 30 million users(followers).<br>
+**Tweets flow:**
+<img width="869" alt="gitData" src="https://user-images.githubusercontent.com/15185122/162225636-550a86bf-1dc4-4ec1-a913-90486f528a5f.png">
+|Approach|Process|Advantages|Drawback|
+|--------|-----|----------|----------|
+|Approach1|<br>i)When homescreen loads,a sample DB query executes and fetches and populates data to homescreen<br>iii)Overall, A **lot of work is done during Read operation whereas less during Write operation** |)No need to maintain any Cache, as write/update for cache is extremely costly|i)Read operation is delayed(Followers), as data needs to be populated at runtime|
+|Approach2|i)Data which needs to be shown in Followers Homescreen is pre-populated and maintained in cache<br> ii)Overall,A **lot of work is done during Write operation whereas less during Read operation** |i)Read operation is faster for follower <br>ii)Write operation is written faster(Followes tweet is stored)<br>|i)Updating Cache happens only in a timely manner<br>ii)Write operation of updating cache is tremendously costly.<br>For Ex: When a followee with 30 million follower tweets,it needs to be updated for all 30 millions followers<br>ii)Even if any of the followers followee posts tweet, this cache needs to be updated|
+
+Twitter uses both Approach1 and Approach2 as it has its own merits and demerits.<br> For Ex:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;i)Followees homepage will be loaded from cache as like Approach2(for normal celebrities with lesser number of tweets or with less followers)<bR>
+&nbsp;&nbsp;&nbsp;&nbsp;ii)when a followee has more than 30 million followers or frequency of tweets is higher, then it follows Approach1<br>
+So whenever a homescreen loads, cache is loaded and only for specific followees request is made and tweets are retrieved.<br> 
