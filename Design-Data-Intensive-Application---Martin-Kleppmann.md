@@ -34,7 +34,7 @@ so Applications faces **Data intensive application challenges** and not Compute 
 
 |Database|Cache|Index|Stream Processing|Batch Processing|
 |--------|-----|-----|-----------------|----------------|
-|Permanently Storing data|Speed up Read|Searching or Filtering by Keys|Handle Data Asynchronously|Splitting the large-sized accumulated data|
+|Permanently Storing data|Speed up Read|Searching or Filtering by Keys|Handle Data Asynchronously|Splitting the large-sized accumulated data Ex:Hadoop|
 
 **Problems with Traditional Methods:**
 
@@ -83,3 +83,24 @@ Twitter uses both Approach1 and Approach2 as it has its own merits and demerits.
 &nbsp;&nbsp;&nbsp;&nbsp;i)Followees homepage will be loaded from cache as like Approach2(for normal celebrities with lesser number of tweets or with less followers)<bR>
 &nbsp;&nbsp;&nbsp;&nbsp;ii)when a followee has more than 30 million followers or frequency of tweets is higher, then it follows Approach1<br>
 So whenever a homescreen loads, cache is loaded and only for specific followees request is made and tweets are retrieved.<br> 
+
+**Response time Calculation:** <br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Response time = Network time + TCP transmission time+Garbage collection time+ Server Code Execution time.<br> 
+&nbsp;&nbsp;&nbsp;&nbsp;so these different layer contribute to the response time. There can be failures happening at any layer such as<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Loss Of NetworkPacket or TCP retransmission or Garbage collection pause or Page fault when reading from disk
+So as response time varies, efficient way to calculate response time is by calculating **median(response time)** and not the mean(response time).Response time is best way measured by Percentiles.Response time should be better. atleast for median.
+
+|Percentile|Usage|
+|----|-----------|
+|p50|Its the median response time, where 50% of the requests time are calculated here|
+|p95|95% of response times|
+|p99|99% of response times|
+|p99.9|ideal response time for 999 in 1000 requests|
+|p99.99|9999 in 10,000 requests|
+
+**Amazon Case study**
+
+i)Amazon usually wants its services with a low response time of 99.9 percentile.<br>
+ii)It will analyze the reasons to bring down the response time of the remaining 0.1 percentile of people, because the person with most purchases will experience slowness.<br>
+iii)As person with most purchases would be a loyal customer and as need to be given more importance, they always try to improve the response time of 99.9 percentile but not upto 99.99 percentile, as it requires a lot of compromises.<br>
