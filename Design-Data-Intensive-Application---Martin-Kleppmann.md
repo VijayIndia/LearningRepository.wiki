@@ -85,22 +85,23 @@ Twitter uses both Approach1 and Approach2 as it has its own merits and demerits.
 So whenever a homescreen loads, cache is loaded and only for specific followees request is made and tweets are retrieved.<br> 
 
 **Response time Calculation:** <br>
-
+&nbsp;&nbsp;&nbsp;&nbsp;Performance of a system is measured in Response time<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Response time = Network time + TCP transmission time+Garbage collection time+ Server Code Execution time.<br> 
 &nbsp;&nbsp;&nbsp;&nbsp;so these different layer contribute to the response time. There can be failures happening at any layer such as<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Loss Of NetworkPacket or TCP retransmission or Garbage collection pause or Page fault when reading from disk
-So as response time varies, efficient way to calculate response time is by calculating **median(response time)** and not the mean(response time).Response time is best way measured by Percentiles.Response time should be better. atleast for median.
+So as response time varies for a request, efficient way to calculate response time is by calculating with **percentiles**.<br>Median(response time) and not the mean(response time) should be used for calculation ,because median is the middle element whereas mean is totaltimetaken/n. Response time should be better atleast for median.
+For Ex: P50 - Its the response time taken for 1 request for which 50% of requests are completed within that time, whereas another 50% of requests have taken more response time than this P50 response time.<br>
 
 |Percentile|Usage|
 |----|-----------|
-|p50|Its the median response time, where 50% of the requests time are calculated here|
-|p95|95% of response times|
-|p99|99% of response times|
+|p50|Its the median response time, where 50% of the response time are calculated here|
+|p95|95% of request will have the lesser time taken for response times,so only 5% h|
+|p99|99% of time taken forresponse times|
 |p99.9|ideal response time for 999 in 1000 requests|
 |p99.99|9999 in 10,000 requests|
 
 **Amazon Case study**
-
-i)Amazon usually wants its services with a low response time of 99.9 percentile.<br>
-ii)It will analyze the reasons to bring down the response time of the remaining 0.1 percentile of people, because the person with most purchases will experience slowness.<br>
+i)Amazon wants its internal services to respond within p99.9, for p99.9 ,99.9 is the theshold and 0.1 is called tail latency
+i)Amazon usually analyzes and improves the tail latency performance.<br>
+ii)It will analyze the reasons to bring down the response time of the remaining 0.1 percentile of people, because the person with most purchases will experience slowness and he will be in that 0.1 percentile.<br>
 iii)As person with most purchases would be a loyal customer and as need to be given more importance, they always try to improve the response time of 99.9 percentile but not upto 99.99 percentile, as it requires a lot of compromises.<br>
