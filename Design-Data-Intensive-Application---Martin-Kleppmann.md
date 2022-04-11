@@ -89,7 +89,7 @@ So whenever a homescreen loads, cache is loaded and only for specific followees 
 &nbsp;&nbsp;&nbsp;&nbsp;Response time = Network time + TCP transmission time+Garbage collection time+ Server Code Execution time.<br> 
 &nbsp;&nbsp;&nbsp;&nbsp;so these different layer contribute to the response time. There can be failures happening at any layer such as<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Loss Of NetworkPacket or TCP retransmission or Garbage collection pause or Page fault when reading from disk
-So as response time varies for a request, efficient way to calculate response time is by calculating with **percentiles**.<br>Median(response time) and not the mean(response time) should be used for calculation ,because median is the middle element whereas mean is totaltimetaken/n. Response time should be better atleast for median.
+So as response time varies for a request and due to the above factors, its important to measure time at client side, efficient way to calculate response time is by calculating with **percentiles**.<br>Median(response time) and not the mean(response time) should be used for calculation ,because median is the middle element whereas mean is totaltimetaken/n. Response time should be better atleast for median.
 For Ex: P50 - Its the response time taken for 1 request for which 50% of requests are completed within that time, whereas another 50% of requests have taken more response time than this P50 response time.<br>
 
 |Percentile|Usage|
@@ -105,3 +105,9 @@ i)Amazon wants its internal services to respond within p99.9, for p99.9 ,99.9 is
 i)Amazon usually analyzes and improves the tail latency performance.<br>
 ii)It will analyze the reasons to bring down the response time of the remaining 0.1 percentile of people, because the person with most purchases will experience slowness and he will be in that 0.1 percentile.<br>
 iii)As person with most purchases would be a loyal customer and as need to be given more importance, they always try to improve the response time of 99.9 percentile but not upto 99.99 percentile, as it requires a lot of compromises.<br>
+
+**Load:**<br>
+i)Distributing share across multiple machines is called as shared-nothing architecture<br>
+ii)A good architecture involves a pragmatic mixture of vertical scaling and horizontal scaling.Ex: Several fairly powerful machines can still be simpler and cheaper than large number of small virtual machines.<br>
+
+
