@@ -110,4 +110,15 @@ iii)As person with most purchases would be a loyal customer and as need to be gi
 i)Distributing share across multiple machines is called as shared-nothing architecture<br>
 ii)A good architecture involves a pragmatic mixture of vertical scaling and horizontal scaling.Ex: Several fairly powerful machines can still be simpler and cheaper than large number of small virtual machines.<br>
 
+||||
+|----|------|-------|
+|Scaling Type|<table><thead><tr><th>Scaling Type</th><th>Reason</th></tr></thead><tbody><tr><td>Automatically increasing Load(Elastic)</td><td>Load is highly Unpredictable</td></tr><tr><td>Manual Load</td><td>Simpler and fewer opertaional surprise</td></tr></tbody></table>||
+|Distributing Service|<table><thead><tr><th>Distributing Service</th><th>Usage</th></tr></thead><tbody><tr><td>Stateless Service</td><td>Straightforward and maintenance free</td></tr><tr><td>Stateful Service</td><td>Lot of Complexities,Ex: Database needs to be scaled up to the maximum level , only then distributed is recommended</td></tr></tbody></table>||
+|Performance Factors|<table><thead><tr><th>Factors for consideration</th></tr></thead><tbody><tr><td>1.Volume of read</td></tr><tr><td>2.Volume of write</td></tr><tr><td>3.Volume of data to store</td></tr><tr><td>4.Complexity of Data</td></tr><tr><td>5.sponses time requirements</td></tr><tr><td>Access Patterns</td></tr></tbody></table>||
+|Maintainability|<table><thead><tr><th>Maintainability</th></tr></thead><tbody><tr><td><b>Operability:</b>Easy for Operations team to run things smoothly.Solution is to have visibility on <b>System health</b></td></tr><tr><td><b>Simplicity:</b>Removing Complexity from system.Solution is to use <b>Abstraction</b> at every level</td></tr><tr><td><b>Evolvability(Extensibility):</b>Should be able to make changes in the future,unanticipated usecases should be able to handle efficiently</td></tr></tbody></table>||
+
+|Functional Requirements|Non-Functional Requirements|
+|-----------------------|---------------------------|
+|1.What it should do|1.Security<br>2.Reliability<br>3.Compliance<br>4.Scalability<br>5.Compatibility<br>6.Maintainability| 
+|2.Allowing data to be stored,retrieved,searched,Processed||
 
