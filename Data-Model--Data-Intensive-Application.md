@@ -21,7 +21,7 @@ Based on the above requirements we have the following data association need:
 
 |DataType Mapping||
 |----------------|----|
-|One-to-One Mapping||
+|One-to-One Mapping|Not a problem|
 |One-to-Many Mapping|One User is associated to multiple jobs or education(i.e When jobs or education is only a string i.e (not a link or a reference page))|
 |Many-to-One Mapping|Multiple People are associated to Each City or Each Company.Ex: Many people are associated to Greater Seattle area |
 |Many-to-Many Mapping|One Users profile has recommendations from multiple other users and also multiple users are recommended by one user|
@@ -33,13 +33,14 @@ There are 3 kinds of data Models:<br>
 
 # Relational Model:<br>
 **Evolution of Databases:**<br>
-|Database Name|Years|
-|-------------|--|
-|Network Model|1970's|
-|Hierarchical Model|1980's|
-|Object Databases|1980's|
-|Xml Databases|2000's|
-
+|Database Name|Years||
+|-------------|--|-----|
+|Hierarchical Model|1980's|DataStorage was Similar to Document databases today which was good with one-to-Many relationship and facing issues with Many-to-Many and joins.It was replaced by relational and network model|
+|Network Model|1970's|It supported one-to-many and many-to-many relationships, where many-to-many was supported by pointing the references through pointers and graph is kind of datastructure used|
+|Object Databases|1980's||
+|Xml Databases|2000's||
+|Relational Database||It uses Query Optimizer which takes care of indexing and access paths are identified by it. Nothing manual needs to be done |
+|Document Database|It uses an improved structure(json structure) over hierarchical & network models , also it overcomes the disadvantage of hierarchical & network model for many-to-one and many-to-many models by making followup read queries or joins and it doesn't follow the access path model of the 70's ||
 Relational Databases overweighed all these databases because it provided an abstraction of its implementation behind a cleaner interface.All other databases wanted the developer to concentrate on the internal implementation.<br>
 
 To avoid Duplicates, data is split and store across multiple tables and connected by foreign key is called **Normalization**.<br>
@@ -48,11 +49,6 @@ For Linkedin CaseStudy, Relational model provides 3 different ways to store data
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)Store data in Normalized form,so that duplicate data is avoided.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)Store data as Xml or Json format.Xml format is supported by Oracle,Mssql,PostgreSql. Json format is supported by Mysql, PostgreSql.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii)Encode json document data and store it in a text column.The disadvantage with this option is data can't be used for querying or searching purpose.
-
-
-### Problems with Relational Models:<br>
-i)OOP languages  requires an additional translation layer while retrieving data from relational models such as Tables,rows.Eventhough ORM tries to reduce the difference in translation layer upto certain extent.<br> 
-
 
 # Document Model:
 **Need for NoSql:**<br>
@@ -68,8 +64,6 @@ i)OOP languages  requires an additional translation layer while retrieving data 
 
 <img width="829" alt="Many_to_Many" src="https://user-images.githubusercontent.com/15185122/165008900-01b3d0cd-c538-4129-affa-e8f21873daa5.png">
 
-**Advantages:**<br>
-i)Json document model prevents the translation layer between application code and Storage layer.<br> 
 
 Disadvantages:<br>
 i)Many-to-One relationship doesn't fit in document model. Ex:  Many People are associated to a single city(id).Using Cities id instead of cityNames , because using Userdefined cityName is not suitable for .so we needed a way to know id is pointing to which city.<br>
@@ -77,6 +71,12 @@ i)Many-to-One relationship doesn't fit in document model. Ex:  Many People are a
 Neutral:
 i)There is a lack of Schema for Json Documents which has its own advantages and disadvantages.<br>
 
-ii)
+### Relational Vs Document Model
 
+|Relational Model|Document Model|
+|----------------|--------------|
+|i)OOP languages requires an additional translation layer while retrieving data from relational models such as Tables,rows.Eventhough ORM tries to reduce the difference in translation layer upto certain extent.|i)Json document model prevents the translation layer between application code and Storage layer.DataModel design is similar to the datastructure used by the application|
+|ii)Better Support for joins|ii)Better performance due to locality as data is present in a single place|
+|iii)Better support for Many-to-One & Many-to-Many relationships<br>|iii)Requires additional DB call or maintain the id-value mapping in application code|
+|iv)Restricted Relational Schema model|Schema Flexibility|
   
