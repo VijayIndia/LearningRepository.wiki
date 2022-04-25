@@ -33,15 +33,17 @@ There are 3 kinds of data Models:<br>
 
 # Relational Model:<br>
 **Evolution of Databases:**<br>
-|Database Name|Years||
-|-------------|--|-----|
-|Hierarchical Model|1980's|DataStorage was Similar to Document databases today which was good with one-to-Many relationship and facing issues with Many-to-Many and joins.It was replaced by relational and network model|
-|Network Model|1970's|It supported one-to-many and many-to-many relationships, where many-to-many was supported by pointing the references through pointers and graph is kind of datastructure used|
-|Object Databases|1980's||
-|Xml Databases|2000's||
-|Relational Database||It uses Query Optimizer which takes care of indexing and access paths are identified by it. Nothing manual needs to be done |
-|Document Database|It uses an improved structure(json structure) over hierarchical & network models , also it overcomes the disadvantage of hierarchical & network model for many-to-one and many-to-many models by making followup read queries or joins and it doesn't follow the access path model of the 70's ||
-Relational Databases overweighed all these databases because it provided an abstraction of its implementation behind a cleaner interface.All other databases wanted the developer to concentrate on the internal implementation.<br>Relational Model uses Declarative Language which is similar to relational Algebra which is passed to Query Optimizer(Engine) for getting the result.The advantage of using Declarative language is it has its own control logic and its much faster as it implements its own parallelization<br>
+|Database Name|Years||Language|
+|-------------|--|-----|------|
+|Hierarchical Model|1980's|DataStorage was Similar to Document databases today which was good with one-to-Many relationship and facing issues with Many-to-Many and joins.It was replaced by relational and network model|Imperative Language(Programming Language kind)|
+|Network Model|1970's|It supported one-to-many and many-to-many relationships, where many-to-many was supported by pointing the references through pointers and graph is kind of datastructure used|Imperative Language(Programming Language kind)|
+|Object Databases|1980's||Imperative Language(Programming Language kind)|
+|Xml Databases|2000's||Imperative Language(Programming Language kind)|
+|Relational Database||It uses Query Optimizer which takes care of indexing and access paths are identified by it. Nothing manual needs to be done |Declarative Language(Like html)|
+|Document Database|It uses an improved structure(json structure) over hierarchical & network models , also it overcomes the disadvantage of hierarchical & network model for many-to-one and many-to-many models by making followup read queries or joins and it doesn't follow the access path model of the 70's ||Imperative Language whereas MongoDB has added support for Declarative query named 'aggregation Pipeline'|
+|MapReduce Querying|||Mix of Imperative and Declarative language|
+
+Relational Databases overweighed all these databases because it provided an abstraction of its implementation behind a cleaner interface.All other databases wanted the developer to concentrate on the internal implementation.<br>Relational Model uses **Declarative Language** which is similar to relational Algebra which is passed to Query Optimizer(Engine) for getting the result.The advantage of using Declarative language is it has its own control logic and its much faster as it implements its own parallelization<br>
 
 
 To avoid Duplicates, data is split and store across multiple tables and connected by foreign key is called **Normalization**.<br>
