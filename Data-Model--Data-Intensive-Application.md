@@ -50,6 +50,11 @@ For Linkedin CaseStudy, Relational model provides 3 different ways to store data
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)Store data as Xml or Json format.Xml format is supported by Oracle,Mssql,PostgreSql. Json format is supported by Mysql, PostgreSql.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii)Encode json document data and store it in a text column.The disadvantage with this option is data can't be used for querying or searching purpose.
 
+
+|Applications of Document Model| Suggested/Not Suggested to use|Example|
+|------|-------|------------|
+|Highly interconnected data|Suggested|Less suggested as Graph Model is more appropriate||
+
 # Document Model:
 **Need for NoSql:**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)Scalability better than relational database<br>
@@ -64,12 +69,16 @@ For Linkedin CaseStudy, Relational model provides 3 different ways to store data
 
 <img width="829" alt="Many_to_Many" src="https://user-images.githubusercontent.com/15185122/165008900-01b3d0cd-c538-4129-affa-e8f21873daa5.png">
 
+|Applications of Document Model| Suggested/Not Suggested to use|Example|
+|------|-------|------------|
+|Only One-to-Many relationship exists|Suggested||
+|Shredding a document like structure into multiple tables|Not Suggested|Ex:Positions ,Education and Contact-info are seperate tables|
+|Referring a nested item in document|Suggested until its not too deeply nested||
+|Analytics Application| Suggested as Many-to-Many relationship is not needed for metrics purpose||
+|Many-to-Many relationship |Not suggested|As it requires de-Normalizing data, requires multiple DB calls,Making Application code complex and slowness due to multiple calls|
 
 Disadvantages:<br>
 i)Many-to-One relationship doesn't fit in document model. Ex:  Many People are associated to a single city(id).Using Cities id instead of cityNames , because using Userdefined cityName is not suitable for .so we needed a way to know id is pointing to which city.<br>
-
-Neutral:
-i)There is a lack of Schema for Json Documents which has its own advantages and disadvantages.<br>
 
 ### Relational Vs Document Model
 
@@ -79,4 +88,10 @@ i)There is a lack of Schema for Json Documents which has its own advantages and 
 |ii)Better Support for joins|ii)Better performance due to locality as data is present in a single place|
 |iii)Better support for Many-to-One & Many-to-Many relationships<br>|iii)Requires additional DB call or maintain the id-value mapping in application code|
 |iv)Restricted Relational Schema model|Schema Flexibility|
-  
+|v)It follows **Schema-on-write** where schema validation happens when data is written in DB whenever there is a change in attribute it requires an Alter query to change schema and update query to update all the rows which creates a performance impact | v) It follows **Schema-on-read** where schema validation happens during read.Incase if name attribute needs to be stored into 2 attributes as first and last Name, every new document we can store with these new fields whereas for old documents which uses 'name' can be handled from application code while reading|  
+
+**Graph Data Model:**
+
+|Applications of Document Model| Suggested/Not Suggested to use|Example|
+|------|-------|------------|
+|Highly interconnected data|Suggested||
