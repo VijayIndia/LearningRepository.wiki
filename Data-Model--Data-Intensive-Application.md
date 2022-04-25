@@ -41,13 +41,14 @@ There are 3 kinds of data Models:<br>
 |Xml Databases|2000's||
 |Relational Database||It uses Query Optimizer which takes care of indexing and access paths are identified by it. Nothing manual needs to be done |
 |Document Database|It uses an improved structure(json structure) over hierarchical & network models , also it overcomes the disadvantage of hierarchical & network model for many-to-one and many-to-many models by making followup read queries or joins and it doesn't follow the access path model of the 70's ||
-Relational Databases overweighed all these databases because it provided an abstraction of its implementation behind a cleaner interface.All other databases wanted the developer to concentrate on the internal implementation.<br>
+Relational Databases overweighed all these databases because it provided an abstraction of its implementation behind a cleaner interface.All other databases wanted the developer to concentrate on the internal implementation.<br>Relational Model uses Declarative Language which is similar to relational Algebra which is passed to Query Optimizer(Engine) for getting the result.The advantage of using Declarative language is it has its own control logic and its much faster as it implements its own parallelization<br>
+
 
 To avoid Duplicates, data is split and store across multiple tables and connected by foreign key is called **Normalization**.<br>
 
 For Linkedin CaseStudy, Relational model provides 3 different ways to store data:<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)Store data in Normalized form,so that duplicate data is avoided.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)Store data as Xml or Json format.Xml format is supported by Oracle,Mssql,PostgreSql. Json format is supported by Mysql, PostgreSql.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)Store data as Xml ,Json format,Mongo Db's BSON format .Xml format is supported by Oracle,Mssql,PostgreSql. Json format is supported by Mysql, PostgreSql.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii)Encode json document data and store it in a text column.The disadvantage with this option is data can't be used for querying or searching purpose.
 
 
@@ -85,10 +86,13 @@ i)Many-to-One relationship doesn't fit in document model. Ex:  Many People are a
 |Relational Model|Document Model|
 |----------------|--------------|
 |i)OOP languages requires an additional translation layer while retrieving data from relational models such as Tables,rows.Eventhough ORM tries to reduce the difference in translation layer upto certain extent.|i)Json document model prevents the translation layer between application code and Storage layer.DataModel design is similar to the datastructure used by the application|
-|ii)Better Support for joins|ii)Better performance due to locality as data is present in a single place|
+|ii)Data is splitted and stored for Normalization.<br>Google's Spanner database ,Oracles multi-table index cluster tables,column-family concept in BigData model(used in cassandra) manages locality  |ii)Better performance due to locality as data is present in a single place|
 |iii)Better support for Many-to-One & Many-to-Many relationships<br>|iii)Requires additional DB call or maintain the id-value mapping in application code|
 |iv)Restricted Relational Schema model|Schema Flexibility|
-|v)It follows **Schema-on-write** where schema validation happens when data is written in DB whenever there is a change in attribute it requires an Alter query to change schema and update query to update all the rows which creates a performance impact | v) It follows **Schema-on-read** where schema validation happens during read.Incase if name attribute needs to be stored into 2 attributes as first and last Name, every new document we can store with these new fields whereas for old documents which uses 'name' can be handled from application code while reading|  
+|v)It follows **Schema-on-write** where schema validation happens when data is written in DB whenever there is a change in attribute it requires an Alter query to change schema and update query to update all the rows which creates a performance impact | v) It follows **Schema-on-read** where schema validation happens during read.<br>old Document fields:name<br>new Document fields:firstName,lastName(name is replaced with these fields)<br> As there is a conflict in the attibutes present in old Document and new Document. As they contain different fields.This conflict can be handled from application code while reading the document <br>`if (user && user.name && !user.first_name) {`<br>  `// Documents written before Dec 8, 2013 don't have first_name`<br>  `user.first_name = user.name.split(" ")[0];`<br>`}`|
+|Schema-on-write is advantageous when all records are expected to have the same structure|Schema-on-read is advantageous when different types of objects are present in a single table as when each object type can't be put in its own table.<br>| 
+||Schema-on-read is also advantageous when Structure of data is determined by external system and we don't have any control and it can change any time.|
+|Better Support for joins|RethinkDB supports relational like joins, MongoDB drivers resolve database references like client-side join| 
 
 **Graph Data Model:**
 
