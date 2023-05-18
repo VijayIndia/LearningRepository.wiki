@@ -1,3 +1,26 @@
+There are 3 types of Databases:<br>
+
+Types of DB| Usage
+--|--
+Relational DB| --
+Non-relational Db(Nosql DB)| --
+Object-oriented DB|--
+
+There are 3 types of Structured data:<br>
+
+Types of Structures| Usage
+---|---
+i)Structured data| Data in pre-defined format rows, columns, json files
+ii)UnStructured data| Audio,Video,Images
+iii)Semi-Structured data| Not formatted in conventional way. Ex such as email,graph,xml 
+
+Types of Nosql Database | Usage
+---|---
+i)Document Database|
+ii)Key-value Stores|
+iii)Column-oriented DB|
+iv)Graph DB |
+
 Database Type|Type|Sql Type|Usage| Example
 ---|---|---|---|---
 Relational DB|OLTP|Relational DB|Transactions,Subscriptions,Taxes,Revenue|Mysql
