@@ -14,12 +14,12 @@ i)Structured data| Data in pre-defined format rows, columns
 ii)UnStructured data| Audio,Video,Images
 iii)Semi-Structured data| Not formatted in conventional way. Ex such as email,graph,xml,json files 
 
-Types of Nosql Database | Usage
----|---
-i)Document Database|
-ii)Key-value Stores|
-iii)Column-oriented DB|
-iv)Graph DB |
+Types of Nosql Database | Usage | Example
+---|---|---
+i)Document Database| | MongoDB,CouchDB
+ii)Key-value Stores| |
+iii)Column-oriented DB| |
+iv)Graph DB | |
 
 Database Type|Type|Sql Type|Usage| Example
 ---|---|---|---|---
