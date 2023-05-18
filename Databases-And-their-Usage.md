@@ -10,9 +10,9 @@ There are 3 types of Structured data:<br>
 
 Types of Structures| Usage
 ---|---
-i)Structured data| Data in pre-defined format rows, columns, json files
+i)Structured data| Data in pre-defined format rows, columns
 ii)UnStructured data| Audio,Video,Images
-iii)Semi-Structured data| Not formatted in conventional way. Ex such as email,graph,xml 
+iii)Semi-Structured data| Not formatted in conventional way. Ex such as email,graph,xml,json files 
 
 Types of Nosql Database | Usage
 ---|---
