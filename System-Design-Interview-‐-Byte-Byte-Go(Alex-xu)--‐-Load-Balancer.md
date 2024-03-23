@@ -17,7 +17,9 @@ read-through cache|Queries Cache first, if not then queries DB|details
        &emsp;&emsp;&emsp;ii)its an in-memory hashtable running only on a single server, how distribution is achieved is by <br>
        &emsp;&emsp;&emsp;iii)It slightly exposes slight stale(Out-of-date) data in exchange to prevent excessive workloads in backend storage systems<br>
        &emsp;&emsp;&emsp;iv)They needed to choose between Latency of fetching cache data vs Load imposed due to cache miss<br>
-
+       &emsp;&emsp;&emsp;v)all-to-all communication pattern<br>
+       &emsp;&emsp;&emsp;vi)Parallel request & batching - 24 key requests and it internally uses DAG(Directed Acyclic Graph)<br>
+       &emsp;&emsp;&emsp;vii)Its stateless<br>
  
 
 
